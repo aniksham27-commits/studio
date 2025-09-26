@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "push-ups",
+      "description": "A person doing push-ups",
+      "imageUrl": "https://images.unsplash.com/photo-1658848507056-24ba67502b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBmaXRuZXNzfGVufDB8fHx8MTc1ODg1OTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "squats",
+      "description": "A person performing a squat",
+      "imageUrl": "https://images.unsplash.com/photo-1485727749690-d091e8284ef3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBmaXRuZXNzfGVufDB8fHx8MTc1ODg1OTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "bicep-curls",
+      "description": "A person doing bicep curls with dumbbells",
+      "imageUrl": "https://images.unsplash.com/photo-1643028588901-87770ed4469c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBmaXRuZXNzfGVufDB8fHx8MTc1ODg1OTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "lunges",
+      "description": "A person doing lunges",
+      "imageUrl": "https://images.unsplash.com/photo-1658848507056-24ba67502b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBmaXRuZXNzfGVufDB8fHx8MTc1ODg1OTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "plank",
+      "description": "A person holding a plank position",
+      "imageUrl": "https://images.unsplash.com/photo-1485727749690-d091e8284ef3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBmaXRuZXNzfGVufDB8fHx8MTc1ODg1OTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "jumping-jacks",
+      "description": "A person doing jumping jacks",
+      "imageUrl": "https://images.unsplash.com/photo-1683587056272-4f7f0abb1b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwZml0bmVzc3xlbnwwfHx8fDE3NTg4NTk1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person fitness"
+    }
+  ]
 }
